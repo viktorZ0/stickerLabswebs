@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Sticker Labs</title>
+  <meta name="description" content="Qué datos usa Sticker Labs y para qué.">
+  <style>
+    :root { --bg: #ffffff; --fg: #1b1530; --muted: #5b5470; --accent: #7c3aed; --card: #f6f3ff; --line: #e6e0f5; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #120d16; --fg: #f5eef7; --muted: #c4b5cc; --accent: #a78bfa; --card: #1b1520; --line: #342b3c; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+    p, li { color: var(--fg); }
+    .muted { color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin: 24px 0; }
+    ul { padding-left: 1.2em; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad</h1>
+  <p class="muted">Sticker Labs · Última actualización: 27 de noviembre de 2026</p>
+
+  <div class="card">
+    <strong>En resumen:</strong> Sticker Labs no tiene cuentas, no te pide datos personales y no vende ni comparte
+    información con anunciantes. Tus stickers se guardan en tu teléfono. Solo enviamos a nuestro servidor lo
+    necesario para convertir videos, GIFs y packs de Telegram, y lo borramos al terminar.
+  </div>
+
+  <h2>Qué hace la app</h2>
+  <p>Sticker Labs es una app para Android que crea stickers de WhatsApp a partir de tus fotos, videos y GIFs, e
+    importa packs de stickers de Telegram.</p>
+
+  <h2>Datos que se quedan en tu teléfono</h2>
+  <ul>
+    <li><strong>Tus packs y stickers.</strong> Se guardan solo en el almacenamiento interno de la app. WhatsApp los
+      lee cuando tú tocas «Agregar a WhatsApp».</li>
+    <li><strong>Tus preferencias</strong> (tema, autor por defecto, filtro de packs) y un identificador aleatorio de
+      instalación. No están ligados a tu nombre, correo ni número.</li>
+    <li><strong>Quitar el fondo de una foto</strong> se hace en tu teléfono con ML Kit, de Google Play services.
+      La foto no se envía a nuestro servidor.</li>
+  </ul>
+
+  <h2>Datos que se envían a nuestro servidor</h2>
+  <p>El servidor de Sticker Labs funciona en Google Cloud Run (Estados Unidos) y solo se usa para:</p>
+  <ul>
+    <li><strong>Convertir un video o un GIF</strong> que tú eliges: se sube el archivo, se convierte en sticker
+      animado y <strong>se borra del servidor apenas termina la conversión</strong>. No lo guardamos ni lo
+      miramos.</li>
+    <li><strong>Importar un pack de Telegram</strong>: se envía el nombre del pack que pegaste. El servidor lo pide
+      a Telegram y te devuelve los stickers convertidos.</li>
+  </ul>
+  <p>Como cualquier servidor de internet, recibe tu <strong>dirección IP</strong>. La usamos solo para limitar el
+    abuso (un máximo de peticiones por IP) y aparece en los registros técnicos de Google Cloud, que Google conserva
+    por un tiempo limitado. No la usamos para identificarte ni para publicidad.</p>
+
+  <h2>Servicios de terceros</h2>
+  <ul>
+    <li><strong>Google Cloud</strong> (servidor) y <strong>Google Play services / ML Kit</strong> (quitar
+      fondos). Consulta la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</li>
+    <li><strong>Telegram</strong>, solo cuando importas un pack, para obtener sus stickers públicos.</li>
+    <li><strong>WhatsApp</strong> recibe los packs que tú decides agregar.</li>
+    <li><strong>KLIPY</strong> (búsqueda de GIFs), solo si la función está disponible en tu versión: tus
+      búsquedas y el identificador aleatorio de instalación se envían a KLIPY desde tu teléfono. Consulta la
+      <a href="https://klipy.com/privacy">política de privacidad de KLIPY</a>.</li>
+  </ul>
+
+  <h2>Lo que no hacemos</h2>
+  <ul>
+    <li>No pedimos registrarte ni iniciar sesión.</li>
+    <li>No accedemos a tus contactos, ubicación, micrófono ni a fotos que no elijas tú.</li>
+    <li>No mostramos anuncios ni vendemos datos.</li>
+    <li>No usamos herramientas de analítica ni rastreo.</li>
+  </ul>
+
+  <h2>Tus decisiones</h2>
+  <p>Puedes borrar un pack desde la app (⋮ → Eliminar pack) o todos tus datos desinstalando la app o borrando sus
+    datos en los ajustes de Android. Los stickers que ya agregaste a WhatsApp se gestionan desde WhatsApp.</p>
+
+  <h2>Niños</h2>
+  <p>La app no está dirigida a menores de 13 años y no recopila a sabiendas datos de niños.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, actualizaremos esta página y la fecha de arriba.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier duda sobre privacidad, escríbenos a <a href="mailto:stickerlabs.app@gmail.com">stickerlabs.app@gmail.com</a>.</p>
+</main>
+</body>
+</html>
