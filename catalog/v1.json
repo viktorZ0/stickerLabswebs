@@ -1,0 +1,219 @@
+{
+ "version": 1,
+ "updated": "2026-11-28",
+ "categories": [
+  {
+   "id": "reacciones",
+   "name": "Reacciones",
+   "emoji": "😂"
+  },
+  {
+   "id": "animales",
+   "name": "Animales",
+   "emoji": "🐶"
+  },
+  {
+   "id": "amor",
+   "name": "Amor",
+   "emoji": "❤️"
+  },
+  {
+   "id": "memes",
+   "name": "Memes",
+   "emoji": "🤣"
+  },
+  {
+   "id": "saludos",
+   "name": "Saludos",
+   "emoji": "👋"
+  },
+  {
+   "id": "comida",
+   "name": "Comida",
+   "emoji": "🍕"
+  },
+  {
+   "id": "otros",
+   "name": "Otros",
+   "emoji": "✨"
+  }
+ ],
+ "packs": [
+  {
+   "id": "tg-Animals",
+   "type": "telegram",
+   "telegram": "Animals",
+   "title": "Perros y gatos",
+   "category": "animales",
+   "animated": false,
+   "count": 50,
+   "featured": true,
+   "thumbs": [
+    "AAMCAgADFQABawkGAhQ9J_3M2-m7KmhXtz9ahwgAAt4AA_R7GQABvYXvbvfFzj0BAAdtAAM9BA",
+    "AAMCAgADFQABawkGAglD8-M6YNaplU2HUNsl7CsAAgQBAAL0exkAAYAR5EArxpz7AQAHbQADPQQ",
+    "AAMCAgADFQABawkGAnKxzFk63Dds1IpUgzsIlKUAAgsBAAL0exkAAbgKzsyhxY7rAQAHbQADPQQ",
+    "AAMCAgADFQABawkGAoycu9G7KvLYIY3RgaBQyqEAAv4AA_R7GQABoBZ_u6Zh4tkBAAdtAAM9BA"
+   ]
+  },
+  {
+   "id": "tg-HotCherry",
+   "type": "telegram",
+   "telegram": "HotCherry",
+   "title": "Hot Cherry",
+   "category": "reacciones",
+   "animated": true,
+   "count": 34,
+   "featured": true,
+   "thumbs": [
+    "AAMCAgADFQABawkGAWG2I7z42b2rGG3MBYgLM0UAAgEAA8A2TxMYLnMwqz8tUQEAB20AAz0E",
+    "AAMCAgADFQABawkGAcYO2n0MsdF12eRfdjXVVD4AAgIAA8A2TxMI9W5F-oSnWQEAB20AAz0E",
+    "AAMCAgADFQABawkGAa8X246MipbMBQMY7jCnpskAAhUAA8A2TxPNVqY7YZ5k5wEAB20AAz0E",
+    "AAMCAgADFQABawkGAamkiPKfqVGSn2doOgRxVKMAAgMAA8A2TxOkKe7mffPAeAEAB20AAz0E"
+   ]
+  },
+  {
+   "id": "tg-penguin",
+   "type": "telegram",
+   "telegram": "penguin",
+   "title": "Pingüino",
+   "category": "saludos",
+   "animated": false,
+   "count": 32,
+   "featured": true,
+   "thumbs": [
+    "AAMCBAADFQABawp7SVFAzyCEeIOqT8hexNeDf2YAAj4GAAIV3PICXY-pQ8xlsQsBAAdtAAM9BA",
+    "AAMCBAADFQABawp7SZxaxtl5jI35tQN00Y89JzMAAj8GAAIV3PIC9BZ7My3NfYoBAAdtAAM9BA",
+    "AAMCBAADFQABawp7SVcVLMhp_jMOnq4UghbrRQkAAkEGAAIV3PICUWZx_81H_uMBAAdtAAM9BA",
+    "AAMCBAADFQABawp7SSN4b2kG00xVUdrFFHbiEYIAAkIGAAIV3PICqaz8tPIgFagBAAdtAAM9BA"
+   ]
+  },
+  {
+   "id": "tg-Sushi",
+   "type": "telegram",
+   "telegram": "Sushi",
+   "title": "Sushi",
+   "category": "comida",
+   "animated": true,
+   "count": 20,
+   "featured": true,
+   "thumbs": [
+    "AAMCAgADFQABawp8A8FQU9r7GWPqmJyTAoSSSloAApYAA0QNzxfo_e7o2BZrigEAB20AAz0E",
+    "AAMCAgADFQABawp8A94D7c0rTh3UujleWtElrsoAApcAA0QNzxcMSNy2gPJU6AEAB20AAz0E",
+    "AAMCAgADFQABawp8A5WHkqQfkteJ1IbsYdukJTQAApgAA0QNzxdZGJMl2P8yGgEAB20AAz0E",
+    "AAMCAgADFQABawp8A48KH25CgFJsBjlMR9-RDIoAApkAA0QNzxdVUDxV0W_0mQEAB20AAz0E"
+   ]
+  },
+  {
+   "id": "tg-MrCat",
+   "type": "telegram",
+   "telegram": "MrCat",
+   "title": "Cathbert el gato",
+   "category": "animales",
+   "animated": true,
+   "count": 26,
+   "featured": true,
+   "thumbs": [
+    "AAMCAgADFQABawkGBFG3ix4QL5-G2ipzS0tsSmkAAj0AA1m7_CWdEnfut2pAZQEAB20AAz0E",
+    "AAMCAgADFQABawkGBP-gZK3ItfuV9gnQoP32E2MAAkkAA1m7_CXRITwimWKcBQEAB20AAz0E",
+    "AAMCAgADFQABawkGBJ6U7LacwMgIVM6MOJJp4zMAAkIAA1m7_CXewW-gOz9b0QEAB20AAz0E",
+    "AAMCAgADFQABawkGBI8GiK7oW_zuIq4IxDzXbscAAkEAA1m7_CUdcZgRrLlSaQEAB20AAz0E"
+   ]
+  },
+  {
+   "id": "tg-UtyaDuck",
+   "type": "telegram",
+   "telegram": "UtyaDuck",
+   "title": "Utya el pato",
+   "category": "reacciones",
+   "animated": true,
+   "count": 40,
+   "featured": false,
+   "thumbs": [
+    "AAMCAgADFQABawp7QhAzhuLeslmnWJ6kgihGNA8AAvIAA1advQoQnYt2U3rSZAEAB20AAz0E",
+    "AAMCAgADFQABawp7QjIPhmZfeTeP7EWyUsw7RYIAAgQBAAJWnb0K3gTRemZm92wBAAdtAAM9BA",
+    "AAMCAgADFQABawp7Qq-5eECEshzZ0p_UrBfaNLMAAv4AA1advQraBGEwLvnX_wEAB20AAz0E",
+    "AAMCAgADFQABawp7QjUwG6Kwc2FnOKXB1Fc_THYAAv8AA1advQrarfp95LxAJAEAB20AAz0E"
+   ]
+  },
+  {
+   "id": "tg-Koala",
+   "type": "telegram",
+   "telegram": "Koala",
+   "title": "La Koala",
+   "category": "reacciones",
+   "animated": true,
+   "count": 26,
+   "featured": false,
+   "thumbs": [
+    "AAMCAgADFQABawp7VjznCvctizUBJMrXHwjQ_HIAAiMAAztgJBRr20ryRlrLWAEAB20AAz0E",
+    "AAMCAgADFQABawp7Vl2m864wgghgk3QNjhGeUEUAAiQAAztgJBT72QKEQEflAQEAB20AAz0E",
+    "AAMCAgADFQABawp7Vu8O0OASOfLZa7iRZlrqCM0AAiUAAztgJBSCV8CoHUQhLQEAB20AAz0E",
+    "AAMCAgADFQABawp7VrrFQIsxuEOZbRAfTjgksgUAAiYAAztgJBTvQRzVXZHkTgEAB20AAz0E"
+   ]
+  },
+  {
+   "id": "tg-Monkey",
+   "type": "telegram",
+   "telegram": "Monkey",
+   "title": "Mono azul",
+   "category": "reacciones",
+   "animated": true,
+   "count": 30,
+   "featured": false,
+   "thumbs": [
+    "AAMCAgADFQABawp7-FUKetAVf5e23W3dBQcF2wQAAkMcAAJ99FlLlUUr9vEd0FUBAAdtAAM9BA",
+    "AAMCAgADFQABawp7-L2iTe8-gIv6DLCSAAGyCUEqAAKCHgACnu24SI_gGkwW9pUoAQAHbQADPQQ",
+    "AAMCAgADFQABawp7-LkyXLpK2S8H9VYjoX1oixQAAsgaAAJ_HlBLtLg7MOSJWpwBAAdtAAM9BA",
+    "AAMCAgADFQABawp7-LTBl_ZeoD9O2bMjFDNWregAAgoZAAJblkhLOTcCmZ1qqekBAAdtAAM9BA"
+   ]
+  },
+  {
+   "id": "tg-Hedgehog",
+   "type": "telegram",
+   "telegram": "Hedgehog",
+   "title": "Erizo",
+   "category": "reacciones",
+   "animated": true,
+   "count": 27,
+   "featured": false,
+   "thumbs": [
+    "AAMCAgADFQABawp7-sDBq04goVLDl57IwdEbCtMAAnYVAALA95BI1-hP6PwpoGMBAAdtAAM9BA",
+    "AAMCAgADFQABawp7-tSNMyUphl5EYjWHu_PcikoAAkAWAAJ7rIlINCUiSJgNLFYBAAdtAAM9BA",
+    "AAMCAgADFQABawp7-unhgs5n7qF_cj9HL0sf-5AAAhsVAAKqgolIeeD_XKhix9MBAAdtAAM9BA",
+    "AAMCAgADFQABawp7-mUnYPflQHPdmI5PW_2c1ioAAr0XAAI5QIlI71NP-niH0DcBAAdtAAM9BA"
+   ]
+  },
+  {
+   "id": "tg-raccoon",
+   "type": "telegram",
+   "telegram": "raccoon",
+   "title": "Mapache",
+   "category": "animales",
+   "animated": false,
+   "count": 12,
+   "featured": false,
+   "thumbs": [
+    "AAMCBQADFQABawp7VdENDipEdS8KZReAZNdhj64AAhcAAxhEygHalTfzYO8jtwEAB20AAz0E",
+    "AAMCBQADFQABawp7VdGGpGza4FEGYsB-JRvCMqkAAhkAAxhEygFhZ3B0KeBLTwEAB20AAz0E",
+    "AAMCBQADFQABawp7VZXxTZGouJmWBP_QAdYAAXknAAIbAAMYRMoBereZARr4AioBAAdtAAM9BA",
+    "AAMCBQADFQABawp7VajloCrlB13YlDmhFn_ikUMAAh0AAxhEygFZv0GKN8MEdwEAB20AAz0E"
+   ]
+  },
+  {
+   "id": "tg-rabbit",
+   "type": "telegram",
+   "telegram": "rabbit",
+   "title": "Robert el conejo",
+   "category": "reacciones",
+   "animated": false,
+   "count": 30,
+   "featured": false,
+   "thumbs": [
+    "AAMCAgADFQABawp7-2G64ItOTnXrRM5v6woPii8AAp8BAAJCr2kAAYePakbKXnlxAQAHbQADPQQ",
+    "AAMCAgADFQABawp7-zLXkaq0WzYW6lkAAUpQ06TsAAKhAQACQq9pAAHseAkNmVMAAekBAAdtAAM9BA",
+    "AAMCAgADFQABawp7-xP7BIC0OLBlUYQ8xRwm_Z4AAqMBAAJCr2kAAW6Ff-FqTNOtAQAHbQADPQQ",
+    "AAMCAgADFQABawp7-8kkQz6OCoM8v3NGREna9YQAAqUBAAJCr2kAAbTQqoc8T6shAQAHbQADPQQ"
+   ]
+  }
+ ]
+}
